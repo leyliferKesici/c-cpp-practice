@@ -26,14 +26,3 @@ g++ -std=c++17 03-recursion/recursive-factorial.cpp -o exercise.exe
 Enter 5 to check that the factorial is 120. Use small nonnegative integers for this exercise.
 
 For the calculator and iterative factorial, compile both .cpp files in the corresponding subfolder together.
-
-## Review notes
-
-These are original study exercises. Compilation does not verify input handling or correctness. Windows testing is pending.
-Some original source files use Windows-1254. If Turkish characters appear garbled, use Reopen with Encoding in VS Code.
-
-- Use positive disk counts for Tower of Hanoi.
-- Run the student writer and reader in the same working directory with fictional data only. Keep names under 16 bytes. Review string bounds and the continuation prompt before wider use.
-- The text exercise overwrites dos1.txt. Review its EOF handling before reuse.
-
-[Original folder references](SOURCES.md)
